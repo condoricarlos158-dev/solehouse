@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "DEMO-1000",
+    "date": "2026-12-13T02:24:02.625Z",
+    "customer": {
+      "name": "Camila Rojas",
+      "email": "camila@correo.demo",
+      "phone": "71000000",
+      "city": "La Paz",
+      "address": "Av. Principal #100",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p1",
+        "name": "Air Jordan 1 High Chicago",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+        "size": 38,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1450
+      }
+    ],
+    "coupon": "",
+    "subtotal": 1450,
+    "discount": 0,
+    "shipping": 25,
+    "total": 1475,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1001",
+    "date": "2026-11-30T01:24:31.625Z",
+    "customer": {
+      "name": "Diego Mamani",
+      "email": "diego@correo.demo",
+      "phone": "71091357",
+      "city": "Sucre",
+      "address": "Av. Principal #101",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p8",
+        "name": "Jordan Luka 2",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+        "size": 39,
+        "color": "Verde",
+        "qty": 2,
+        "price": 1380
+      },
+      {
+        "id": "p13",
+        "name": "Air Force 1 High Sail",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 40,
+        "color": "Gris",
+        "qty": 1,
+        "price": 1150
+      }
+    ],
+    "coupon": "",
+    "subtotal": 3910,
+    "discount": 0,
+    "shipping": 0,
+    "total": 3910,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1002",
+    "date": "2026-12-01T00:25:00.625Z",
+    "customer": {
+      "name": "Valeria Quispe",
+      "email": "valeria@correo.demo",
+      "phone": "71182714",
+      "city": "Santa Cruz",
+      "address": "Av. Principal #102",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p15",
+        "name": "Nike Pegasus 41",
+        "image": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+        "size": 40,
+        "color": "Rojo",
+        "qty": 1,
+        "price": 1190
+      },
+      {
+        "id": "p20",
+        "name": "Adidas Ultraboost Light",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 41,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      },
+      {
+        "id": "p25",
+        "name": "Nike Dunk Low Panda",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 42,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1190
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5960,
+    "status": "Enviado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1003",
+    "date": "2026-12-01T23:25:29.625Z",
+    "customer": {
+      "name": "Luis Fernández",
+      "email": "luis@correo.demo",
+      "phone": "71274071",
+      "city": "Cochabamba",
+      "address": "Av. Principal #103",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p22",
+        "name": "New Balance Fresh Foam 1080",
+        "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+        "size": 41,
+        "color": "Crema",
+        "qty": 2,
+        "price": 1480
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2960,
+    "status": "Pagado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1004",
+    "date": "2026-12-02T22:25:58.625Z",
+    "customer": {
+      "name": "Andrea Flores",
+      "email": "andrea@correo.demo",
+      "phone": "71365428",
+      "city": "El Alto",
+      "address": "Av. Principal #104",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p29",
+        "name": "Adidas Gazelle Indoor",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 42,
+        "color": "Gris",
+        "qty": 1,
+        "price": 950
+      },
+      {
+        "id": "p34",
+        "name": "Vans Old Skool",
+        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+        "size": 43,
+        "color": "Azul",
+        "qty": 2,
+        "price": 690
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2330,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2330,
+    "status": "Pendiente",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1005",
+    "date": "2026-12-03T21:26:27.625Z",
+    "customer": {
+      "name": "Marco Vargas",
+      "email": "marco@correo.demo",
+      "phone": "71456785",
+      "city": "Oruro",
+      "address": "Av. Principal #105",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p36",
+        "name": "Jordan 1 Mid Kids",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 33,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 750
+      },
+      {
+        "id": "p41",
+        "name": "Nike Revolution 7 Kids",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 34,
+        "color": "Negro",
+        "qty": 1,
+        "price": 390
+      },
+      {
+        "id": "p4",
+        "name": "Air Jordan 4 Military Blue",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 45,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5470,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5470,
+    "status": "Cancelado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1006",
+    "date": "2026-12-04T20:26:56.625Z",
+    "customer": {
+      "name": "Daniela Choque",
+      "email": "daniela@correo.demo",
+      "phone": "71548142",
+      "city": "Potosí",
+      "address": "Av. Principal #106",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p1",
+        "name": "Air Jordan 1 High Chicago",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+        "size": 44,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1450
+      }
+    ],
+    "coupon": "",
+    "subtotal": 1450,
+    "discount": 0,
+    "shipping": 25,
+    "total": 1475,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1007",
+    "date": "2026-12-05T19:27:25.625Z",
+    "customer": {
+      "name": "José Calle",
+      "email": "josé@correo.demo",
+      "phone": "71639499",
+      "city": "Tarija",
+      "address": "Av. Principal #107",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p8",
+        "name": "Jordan Luka 2",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+        "size": 45,
+        "color": "Verde",
+        "qty": 2,
+        "price": 1380
+      },
+      {
+        "id": "p13",
+        "name": "Air Force 1 High Sail",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 46,
+        "color": "Gris",
+        "qty": 1,
+        "price": 1150
+      }
+    ],
+    "coupon": "",
+    "subtotal": 3910,
+    "discount": 0,
+    "shipping": 0,
+    "total": 3910,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1008",
+    "date": "2026-12-06T18:27:54.625Z",
+    "customer": {
+      "name": "Lucía Torrez",
+      "email": "lucía@correo.demo",
+      "phone": "71730856",
+      "city": "La Paz",
+      "address": "Av. Principal #108",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p15",
+        "name": "Nike Pegasus 41",
+        "image": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+        "size": 46,
+        "color": "Rojo",
+        "qty": 1,
+        "price": 1190
+      },
+      {
+        "id": "p20",
+        "name": "Adidas Ultraboost Light",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 38,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      },
+      {
+        "id": "p25",
+        "name": "Nike Dunk Low Panda",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 39,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1190
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5960,
+    "status": "Enviado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1009",
+    "date": "2026-12-07T17:28:23.625Z",
+    "customer": {
+      "name": "Pablo Condori",
+      "email": "pablo@correo.demo",
+      "phone": "71822213",
+      "city": "Sucre",
+      "address": "Av. Principal #109",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p22",
+        "name": "New Balance Fresh Foam 1080",
+        "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+        "size": 38,
+        "color": "Crema",
+        "qty": 2,
+        "price": 1480
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2960,
+    "status": "Pagado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1010",
+    "date": "2026-12-08T16:28:52.625Z",
+    "customer": {
+      "name": "Sofía Aguilar",
+      "email": "sofía@correo.demo",
+      "phone": "71913570",
+      "city": "Santa Cruz",
+      "address": "Av. Principal #110",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p29",
+        "name": "Adidas Gazelle Indoor",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 39,
+        "color": "Gris",
+        "qty": 1,
+        "price": 950
+      },
+      {
+        "id": "p34",
+        "name": "Vans Old Skool",
+        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+        "size": 40,
+        "color": "Azul",
+        "qty": 2,
+        "price": 690
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2330,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2330,
+    "status": "Pendiente",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1011",
+    "date": "2026-12-09T15:29:21.625Z",
+    "customer": {
+      "name": "Rodrigo Salazar",
+      "email": "rodrigo@correo.demo",
+      "phone": "72004927",
+      "city": "Cochabamba",
+      "address": "Av. Principal #111",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p36",
+        "name": "Jordan 1 Mid Kids",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 31,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 750
+      },
+      {
+        "id": "p41",
+        "name": "Nike Revolution 7 Kids",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 32,
+        "color": "Negro",
+        "qty": 1,
+        "price": 390
+      },
+      {
+        "id": "p4",
+        "name": "Air Jordan 4 Military Blue",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 42,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5470,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5470,
+    "status": "Cancelado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1012",
+    "date": "2026-12-11T01:36:30.625Z",
+    "customer": {
+      "name": "Camila Rojas",
+      "email": "camila@correo.demo",
+      "phone": "72096284",
+      "city": "El Alto",
+      "address": "Av. Principal #112",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p1",
+        "name": "Air Jordan 1 High Chicago",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+        "size": 41,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1450
+      }
+    ],
+    "coupon": "",
+    "subtotal": 1450,
+    "discount": 0,
+    "shipping": 25,
+    "total": 1475,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1013",
+    "date": "2026-12-12T00:36:59.625Z",
+    "customer": {
+      "name": "Diego Mamani",
+      "email": "diego@correo.demo",
+      "phone": "72187641",
+      "city": "Oruro",
+      "address": "Av. Principal #113",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p8",
+        "name": "Jordan Luka 2",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+        "size": 42,
+        "color": "Verde",
+        "qty": 2,
+        "price": 1380
+      },
+      {
+        "id": "p13",
+        "name": "Air Force 1 High Sail",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 43,
+        "color": "Gris",
+        "qty": 1,
+        "price": 1150
+      }
+    ],
+    "coupon": "",
+    "subtotal": 3910,
+    "discount": 0,
+    "shipping": 0,
+    "total": 3910,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1014",
+    "date": "2026-12-12T23:37:28.625Z",
+    "customer": {
+      "name": "Valeria Quispe",
+      "email": "valeria@correo.demo",
+      "phone": "72278998",
+      "city": "Potosí",
+      "address": "Av. Principal #114",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p15",
+        "name": "Nike Pegasus 41",
+        "image": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+        "size": 43,
+        "color": "Rojo",
+        "qty": 1,
+        "price": 1190
+      },
+      {
+        "id": "p20",
+        "name": "Adidas Ultraboost Light",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 44,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      },
+      {
+        "id": "p25",
+        "name": "Nike Dunk Low Panda",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 45,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1190
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5960,
+    "status": "Enviado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1015",
+    "date": "2026-11-29T22:37:57.625Z",
+    "customer": {
+      "name": "Luis Fernández",
+      "email": "luis@correo.demo",
+      "phone": "72370355",
+      "city": "Tarija",
+      "address": "Av. Principal #115",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p22",
+        "name": "New Balance Fresh Foam 1080",
+        "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+        "size": 44,
+        "color": "Crema",
+        "qty": 2,
+        "price": 1480
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2960,
+    "status": "Pagado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1016",
+    "date": "2026-11-30T21:38:26.625Z",
+    "customer": {
+      "name": "Andrea Flores",
+      "email": "andrea@correo.demo",
+      "phone": "72461712",
+      "city": "La Paz",
+      "address": "Av. Principal #116",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p29",
+        "name": "Adidas Gazelle Indoor",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 45,
+        "color": "Gris",
+        "qty": 1,
+        "price": 950
+      },
+      {
+        "id": "p34",
+        "name": "Vans Old Skool",
+        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+        "size": 46,
+        "color": "Azul",
+        "qty": 2,
+        "price": 690
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2330,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2330,
+    "status": "Pendiente",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1017",
+    "date": "2026-12-01T20:38:55.625Z",
+    "customer": {
+      "name": "Marco Vargas",
+      "email": "marco@correo.demo",
+      "phone": "72553069",
+      "city": "Sucre",
+      "address": "Av. Principal #117",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p36",
+        "name": "Jordan 1 Mid Kids",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 29,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 750
+      },
+      {
+        "id": "p41",
+        "name": "Nike Revolution 7 Kids",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 30,
+        "color": "Negro",
+        "qty": 1,
+        "price": 390
+      },
+      {
+        "id": "p4",
+        "name": "Air Jordan 4 Military Blue",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 39,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5470,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5470,
+    "status": "Cancelado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1018",
+    "date": "2026-12-02T19:39:24.625Z",
+    "customer": {
+      "name": "Daniela Choque",
+      "email": "daniela@correo.demo",
+      "phone": "72644426",
+      "city": "Santa Cruz",
+      "address": "Av. Principal #118",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p1",
+        "name": "Air Jordan 1 High Chicago",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+        "size": 38,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1450
+      }
+    ],
+    "coupon": "",
+    "subtotal": 1450,
+    "discount": 0,
+    "shipping": 25,
+    "total": 1475,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1019",
+    "date": "2026-12-03T18:39:53.625Z",
+    "customer": {
+      "name": "José Calle",
+      "email": "josé@correo.demo",
+      "phone": "72735783",
+      "city": "Cochabamba",
+      "address": "Av. Principal #119",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p8",
+        "name": "Jordan Luka 2",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+        "size": 39,
+        "color": "Verde",
+        "qty": 2,
+        "price": 1380
+      },
+      {
+        "id": "p13",
+        "name": "Air Force 1 High Sail",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 40,
+        "color": "Gris",
+        "qty": 1,
+        "price": 1150
+      }
+    ],
+    "coupon": "",
+    "subtotal": 3910,
+    "discount": 0,
+    "shipping": 0,
+    "total": 3910,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1020",
+    "date": "2026-12-04T17:40:22.625Z",
+    "customer": {
+      "name": "Lucía Torrez",
+      "email": "lucía@correo.demo",
+      "phone": "72827140",
+      "city": "El Alto",
+      "address": "Av. Principal #120",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p15",
+        "name": "Nike Pegasus 41",
+        "image": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+        "size": 40,
+        "color": "Rojo",
+        "qty": 1,
+        "price": 1190
+      },
+      {
+        "id": "p20",
+        "name": "Adidas Ultraboost Light",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 41,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      },
+      {
+        "id": "p25",
+        "name": "Nike Dunk Low Panda",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 42,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1190
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5960,
+    "status": "Enviado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1021",
+    "date": "2026-12-05T16:40:51.625Z",
+    "customer": {
+      "name": "Pablo Condori",
+      "email": "pablo@correo.demo",
+      "phone": "72918497",
+      "city": "Oruro",
+      "address": "Av. Principal #121",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p22",
+        "name": "New Balance Fresh Foam 1080",
+        "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+        "size": 41,
+        "color": "Crema",
+        "qty": 2,
+        "price": 1480
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2960,
+    "status": "Pagado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1022",
+    "date": "2026-12-06T15:41:20.625Z",
+    "customer": {
+      "name": "Sofía Aguilar",
+      "email": "sofía@correo.demo",
+      "phone": "73009854",
+      "city": "Potosí",
+      "address": "Av. Principal #122",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p29",
+        "name": "Adidas Gazelle Indoor",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 42,
+        "color": "Gris",
+        "qty": 1,
+        "price": 950
+      },
+      {
+        "id": "p34",
+        "name": "Vans Old Skool",
+        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+        "size": 43,
+        "color": "Azul",
+        "qty": 2,
+        "price": 690
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2330,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2330,
+    "status": "Pendiente",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1023",
+    "date": "2026-12-08T01:48:29.625Z",
+    "customer": {
+      "name": "Rodrigo Salazar",
+      "email": "rodrigo@correo.demo",
+      "phone": "73101211",
+      "city": "Tarija",
+      "address": "Av. Principal #123",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p36",
+        "name": "Jordan 1 Mid Kids",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 35,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 750
+      },
+      {
+        "id": "p41",
+        "name": "Nike Revolution 7 Kids",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 28,
+        "color": "Negro",
+        "qty": 1,
+        "price": 390
+      },
+      {
+        "id": "p4",
+        "name": "Air Jordan 4 Military Blue",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 45,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5470,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5470,
+    "status": "Cancelado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1024",
+    "date": "2026-12-09T00:48:58.625Z",
+    "customer": {
+      "name": "Camila Rojas",
+      "email": "camila@correo.demo",
+      "phone": "73192568",
+      "city": "La Paz",
+      "address": "Av. Principal #124",
+      "notes": ""
+    },
+    "payment": "Pago con QR",
+    "items": [
+      {
+        "id": "p1",
+        "name": "Air Jordan 1 High Chicago",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+        "size": 44,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1450
+      }
+    ],
+    "coupon": "",
+    "subtotal": 1450,
+    "discount": 0,
+    "shipping": 25,
+    "total": 1475,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1025",
+    "date": "2026-12-09T23:49:27.625Z",
+    "customer": {
+      "name": "Diego Mamani",
+      "email": "diego@correo.demo",
+      "phone": "73283925",
+      "city": "Sucre",
+      "address": "Av. Principal #125",
+      "notes": ""
+    },
+    "payment": "Transferencia bancaria",
+    "items": [
+      {
+        "id": "p8",
+        "name": "Jordan Luka 2",
+        "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+        "size": 45,
+        "color": "Verde",
+        "qty": 2,
+        "price": 1380
+      },
+      {
+        "id": "p13",
+        "name": "Air Force 1 High Sail",
+        "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+        "size": 46,
+        "color": "Gris",
+        "qty": 1,
+        "price": 1150
+      }
+    ],
+    "coupon": "",
+    "subtotal": 3910,
+    "discount": 0,
+    "shipping": 0,
+    "total": 3910,
+    "status": "Entregado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1026",
+    "date": "2026-12-10T22:49:56.625Z",
+    "customer": {
+      "name": "Valeria Quispe",
+      "email": "valeria@correo.demo",
+      "phone": "73375282",
+      "city": "Santa Cruz",
+      "address": "Av. Principal #126",
+      "notes": ""
+    },
+    "payment": "Contra entrega",
+    "items": [
+      {
+        "id": "p15",
+        "name": "Nike Pegasus 41",
+        "image": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+        "size": 46,
+        "color": "Rojo",
+        "qty": 1,
+        "price": 1190
+      },
+      {
+        "id": "p20",
+        "name": "Adidas Ultraboost Light",
+        "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+        "size": 38,
+        "color": "Blanco",
+        "qty": 2,
+        "price": 1790
+      },
+      {
+        "id": "p25",
+        "name": "Nike Dunk Low Panda",
+        "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+        "size": 39,
+        "color": "Negro",
+        "qty": 1,
+        "price": 1190
+      }
+    ],
+    "coupon": "",
+    "subtotal": 5960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 5960,
+    "status": "Enviado",
+    "demo": true
+  },
+  {
+    "id": "DEMO-1027",
+    "date": "2026-12-11T21:50:25.625Z",
+    "customer": {
+      "name": "Luis Fernández",
+      "email": "luis@correo.demo",
+      "phone": "73466639",
+      "city": "Cochabamba",
+      "address": "Av. Principal #127",
+      "notes": ""
+    },
+    "payment": "Tarjeta (simulado)",
+    "items": [
+      {
+        "id": "p22",
+        "name": "New Balance Fresh Foam 1080",
+        "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+        "size": 38,
+        "color": "Crema",
+        "qty": 2,
+        "price": 1480
+      }
+    ],
+    "coupon": "",
+    "subtotal": 2960,
+    "discount": 0,
+    "shipping": 0,
+    "total": 2960,
+    "status": "Pagado",
+    "demo": true
+  }
+]

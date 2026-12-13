@@ -1,0 +1,1884 @@
+[
+  {
+    "id": "p1",
+    "slug": "air-jordan-1-high-chicago",
+    "name": "Air Jordan 1 High Chicago",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.2,
+    "reviews": 20,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p2",
+    "slug": "air-jordan-1-low-panda",
+    "name": "Air Jordan 1 Low Panda",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1150,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 8,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.9,
+    "reviews": 57,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p3",
+    "slug": "air-jordan-3-white-cement",
+    "name": "Air Jordan 3 White Cement",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1650,
+    "oldPrice": 1900,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 13,
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.8,
+    "reviews": 94,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p4",
+    "slug": "air-jordan-4-military-blue",
+    "name": "Air Jordan 4 Military Blue",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1790,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.7,
+    "reviews": 131,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p5",
+    "slug": "air-jordan-5-fire-red",
+    "name": "Air Jordan 5 Fire Red",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1590,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.6,
+    "reviews": 168,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p6",
+    "slug": "air-jordan-11-concord",
+    "name": "Air Jordan 11 Concord",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 2100,
+    "oldPrice": null,
+    "badge": "Edición limitada",
+    "colors": [
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 6,
+    "images": [
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.5,
+    "reviews": 205,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p7",
+    "slug": "air-jordan-6-infrared",
+    "name": "Air Jordan 6 Infrared",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1680,
+    "oldPrice": 1850,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 11,
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.4,
+    "reviews": 242,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p8",
+    "slug": "jordan-luka-2",
+    "name": "Jordan Luka 2",
+    "brand": "Jordan",
+    "category": "jordan",
+    "price": 1380,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 16,
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Silueta heredada de la cancha, con cuero premium, entresuela con cámara de aire y suela de agarre total. Una pieza de colección para usar todos los días.",
+    "rating": 4.3,
+    "reviews": 279,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p9",
+    "slug": "air-force-1-07-white",
+    "name": "Air Force 1 07 White",
+    "brand": "Nike",
+    "category": "air-force",
+    "price": 990,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 21,
+    "images": [
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Cuero suave, costuras reforzadas y la amortiguación Air que lo hizo famoso. Combina con todo y se ve mejor con el uso.",
+    "rating": 4.2,
+    "reviews": 316,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p10",
+    "slug": "air-force-1-black-mono",
+    "name": "Air Force 1 Black Mono",
+    "brand": "Nike",
+    "category": "air-force",
+    "price": 1050,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Cuero suave, costuras reforzadas y la amortiguación Air que lo hizo famoso. Combina con todo y se ve mejor con el uso.",
+    "rating": 4.9,
+    "reviews": 353,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p11",
+    "slug": "air-force-1-shadow",
+    "name": "Air Force 1 Shadow",
+    "brand": "Nike",
+    "category": "air-force",
+    "price": 1090,
+    "oldPrice": 1250,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 9,
+    "images": [
+      "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Cuero suave, costuras reforzadas y la amortiguación Air que lo hizo famoso. Combina con todo y se ve mejor con el uso.",
+    "rating": 4.8,
+    "reviews": 390,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p12",
+    "slug": "air-force-1-low-triple-red",
+    "name": "Air Force 1 Low Triple Red",
+    "brand": "Nike",
+    "category": "air-force",
+    "price": 1020,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Cuero suave, costuras reforzadas y la amortiguación Air que lo hizo famoso. Combina con todo y se ve mejor con el uso.",
+    "rating": 4.7,
+    "reviews": 47,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p13",
+    "slug": "air-force-1-high-sail",
+    "name": "Air Force 1 High Sail",
+    "brand": "Nike",
+    "category": "air-force",
+    "price": 1150,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 19,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Cuero suave, costuras reforzadas y la amortiguación Air que lo hizo famoso. Combina con todo y se ve mejor con el uso.",
+    "rating": 4.6,
+    "reviews": 84,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p14",
+    "slug": "air-force-1-utility",
+    "name": "Air Force 1 Utility",
+    "brand": "Nike",
+    "category": "air-force",
+    "price": 1190,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Cuero suave, costuras reforzadas y la amortiguación Air que lo hizo famoso. Combina con todo y se ve mejor con el uso.",
+    "rating": 4.5,
+    "reviews": 121,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p15",
+    "slug": "nike-pegasus-41",
+    "name": "Nike Pegasus 41",
+    "brand": "Nike",
+    "category": "running",
+    "price": 1190,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 7,
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.4,
+    "reviews": 158,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p16",
+    "slug": "nike-invincible-3",
+    "name": "Nike Invincible 3",
+    "brand": "Nike",
+    "category": "running",
+    "price": 1590,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 12,
+    "images": [
+      "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.3,
+    "reviews": 195,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p17",
+    "slug": "nike-vomero-17",
+    "name": "Nike Vomero 17",
+    "brand": "Nike",
+    "category": "running",
+    "price": 1290,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 17,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.2,
+    "reviews": 232,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p18",
+    "slug": "nike-zoom-fly-6",
+    "name": "Nike Zoom Fly 6",
+    "brand": "Nike",
+    "category": "running",
+    "price": 1750,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 22,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.9,
+    "reviews": 269,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p19",
+    "slug": "nike-structure-25",
+    "name": "Nike Structure 25",
+    "brand": "Nike",
+    "category": "running",
+    "price": 1250,
+    "oldPrice": 1450,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.8,
+    "reviews": 306,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p20",
+    "slug": "adidas-ultraboost-light",
+    "name": "Adidas Ultraboost Light",
+    "brand": "Adidas",
+    "category": "running",
+    "price": 1790,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.7,
+    "reviews": 343,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p21",
+    "slug": "asics-gel-kayano-31",
+    "name": "Asics Gel-Kayano 31",
+    "brand": "Asics",
+    "category": "running",
+    "price": 1690,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.6,
+    "reviews": 380,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p22",
+    "slug": "new-balance-fresh-foam-1080",
+    "name": "New Balance Fresh Foam 1080",
+    "brand": "New Balance",
+    "category": "running",
+    "price": 1480,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.5,
+    "reviews": 37,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p23",
+    "slug": "puma-velocity-nitro-3",
+    "name": "Puma Velocity Nitro 3",
+    "brand": "Puma",
+    "category": "running",
+    "price": 1090,
+    "oldPrice": 1290,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.4,
+    "reviews": 74,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p24",
+    "slug": "nike-revolution-7",
+    "name": "Nike Revolution 7",
+    "brand": "Nike",
+    "category": "running",
+    "price": 650,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 8,
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Espuma de alto retorno, malla transpirable y suela con tracción para asfalto. Pensado para entrenar, trotar y competir sin molestias.",
+    "rating": 4.3,
+    "reviews": 111,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p25",
+    "slug": "nike-dunk-low-panda",
+    "name": "Nike Dunk Low Panda",
+    "brand": "Nike",
+    "category": "urbanos",
+    "price": 1190,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 13,
+    "images": [
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.2,
+    "reviews": 148,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p26",
+    "slug": "nike-air-max-90",
+    "name": "Nike Air Max 90",
+    "brand": "Nike",
+    "category": "urbanos",
+    "price": 1450,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.9,
+    "reviews": 185,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p27",
+    "slug": "nike-air-max-97",
+    "name": "Nike Air Max 97",
+    "brand": "Nike",
+    "category": "urbanos",
+    "price": 1750,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 23,
+    "images": [
+      "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.8,
+    "reviews": 222,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p28",
+    "slug": "adidas-samba-og",
+    "name": "Adidas Samba OG",
+    "brand": "Adidas",
+    "category": "urbanos",
+    "price": 990,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 6,
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.7,
+    "reviews": 259,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p29",
+    "slug": "adidas-gazelle-indoor",
+    "name": "Adidas Gazelle Indoor",
+    "brand": "Adidas",
+    "category": "urbanos",
+    "price": 950,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 11,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.6,
+    "reviews": 296,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p30",
+    "slug": "new-balance-550",
+    "name": "New Balance 550",
+    "brand": "New Balance",
+    "category": "urbanos",
+    "price": 1290,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 16,
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.5,
+    "reviews": 333,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p31",
+    "slug": "new-balance-9060",
+    "name": "New Balance 9060",
+    "brand": "New Balance",
+    "category": "urbanos",
+    "price": 1590,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 21,
+    "images": [
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.4,
+    "reviews": 370,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p32",
+    "slug": "puma-suede-classic",
+    "name": "Puma Suede Classic",
+    "brand": "Puma",
+    "category": "urbanos",
+    "price": 790,
+    "oldPrice": 920,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 4,
+    "images": [
+      "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.3,
+    "reviews": 27,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p33",
+    "slug": "converse-chuck-70",
+    "name": "Converse Chuck 70",
+    "brand": "Converse",
+    "category": "urbanos",
+    "price": 890,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 9,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.2,
+    "reviews": 64,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p34",
+    "slug": "vans-old-skool",
+    "name": "Vans Old Skool",
+    "brand": "Vans",
+    "category": "urbanos",
+    "price": 690,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      }
+    ],
+    "sizes": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "stock": 0,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Diseño de calle con materiales resistentes, plantilla cómoda y perfil limpio. Una zapatilla que se nota sin esforzarse.",
+    "rating": 4.9,
+    "reviews": 101,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p35",
+    "slug": "air-force-1-le-kids",
+    "name": "Air Force 1 LE Kids",
+    "brand": "Nike",
+    "category": "ninos",
+    "price": 690,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 19,
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.8,
+    "reviews": 138,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p36",
+    "slug": "jordan-1-mid-kids",
+    "name": "Jordan 1 Mid Kids",
+    "brand": "Jordan",
+    "category": "ninos",
+    "price": 750,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.7,
+    "reviews": 175,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p37",
+    "slug": "nike-star-runner-4-kids",
+    "name": "Nike Star Runner 4 Kids",
+    "brand": "Nike",
+    "category": "ninos",
+    "price": 450,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 7,
+    "images": [
+      "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.6,
+    "reviews": 212,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p38",
+    "slug": "nike-dunk-low-kids",
+    "name": "Nike Dunk Low Kids",
+    "brand": "Nike",
+    "category": "ninos",
+    "price": 640,
+    "oldPrice": 740,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 12,
+    "images": [
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.5,
+    "reviews": 249,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p39",
+    "slug": "adidas-superstar-kids",
+    "name": "Adidas Superstar Kids",
+    "brand": "Adidas",
+    "category": "ninos",
+    "price": 580,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Naranja",
+        "hex": "#f97316"
+      },
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 17,
+    "images": [
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.4,
+    "reviews": 286,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p40",
+    "slug": "puma-anzarun-kids",
+    "name": "Puma Anzarun Kids",
+    "brand": "Puma",
+    "category": "ninos",
+    "price": 420,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 22,
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.3,
+    "reviews": 323,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p41",
+    "slug": "nike-revolution-7-kids",
+    "name": "Nike Revolution 7 Kids",
+    "brand": "Nike",
+    "category": "ninos",
+    "price": 390,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#111111"
+      },
+      {
+        "name": "Rojo",
+        "hex": "#d62828"
+      },
+      {
+        "name": "Gris",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.2,
+    "reviews": 360,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p42",
+    "slug": "new-balance-574-kids",
+    "name": "New Balance 574 Kids",
+    "brand": "New Balance",
+    "category": "ninos",
+    "price": 560,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Azul",
+        "hex": "#1d4ed8"
+      },
+      {
+        "name": "Verde",
+        "hex": "#16a34a"
+      },
+      {
+        "name": "Crema",
+        "hex": "#e7dcc3"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "stock": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Ligeras, flexibles y fáciles de poner. Suela antideslizante y materiales resistentes para el ritmo de los más chicos.",
+    "rating": 4.9,
+    "reviews": 397,
+    "featured": false,
+    "active": true
+  }
+]
