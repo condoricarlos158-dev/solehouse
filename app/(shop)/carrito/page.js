@@ -1,14 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 import { useStore, FREE_SHIPPING } from "@/components/StoreContext";
 import SafeImage from "@/components/SafeImage";
+import CouponBox from "@/components/CouponBox";
 import { money } from "@/lib/format";
 
 export default function CarritoPage() {
-  const { cart, subtotal, discount, shipping, total, coupon, setQty, removeLine, applyCoupon } = useStore();
-  const [code, setCode] = useState("");
+  const { cart, subtotal, discount, shipping, total, coupon, setQty, removeLine } = useStore();
 
   if (cart.length === 0) {
     return (
@@ -62,11 +61,7 @@ export default function CarritoPage() {
           <div className="row-between"><span>Envío</span><span>{shipping === 0 ? "Gratis" : money(shipping)}</span></div>
           <div className="row-between total"><span>Total</span><span>{money(total)}</span></div>
 
-          <form className="coupon" onSubmit={(e) => { e.preventDefault(); applyCoupon(code); setCode(""); }}>
-            <input className="input" value={code} onChange={(e) => setCode(e.target.value)} placeholder="Código de cupón" />
-            <button className="btn btn-ghost" type="submit">Aplicar</button>
-          </form>
-          <small className="muted">Prueba: SOLE10 o BIENVENIDO</small>
+          <CouponBox />
 
           <Link href="/checkout" className="btn btn-primary btn-lg btn-block" style={{ marginTop: 16 }}>
             Finalizar compra

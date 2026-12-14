@@ -119,6 +119,8 @@ export function StoreProvider({ children }) {
     coupon
   );
 
+  const removeCoupon = useCallback(() => setCoupon(""), []);
+
   const applyCoupon = useCallback(
     (code) => {
       const c = String(code || "").trim().toUpperCase();
@@ -198,7 +200,7 @@ export function StoreProvider({ children }) {
   const value = {
     ready, products, visibleProducts, refresh,
     cart: lines, count, subtotal, discount, shipping, total, coupon,
-    addToCart, setQty, removeLine, applyCoupon, placeOrder,
+    addToCart, setQty, removeLine, applyCoupon, removeCoupon, placeOrder,
     saveProduct, deleteProduct, resetProducts,
     drawer, openDrawer: () => setDrawer(true), closeDrawer: () => setDrawer(false),
     toast, api,

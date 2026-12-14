@@ -10,12 +10,14 @@ import SafeImage from "../SafeImage";
 import ProductForm from "./ProductForm";
 import Dashboard from "./Dashboard";
 import AccountTab from "./AccountTab";
+import ReviewsTab from "./ReviewsTab";
 import { dateEs, money } from "@/lib/format";
 
 const TABS = [
   ["dashboard", "Dashboard"],
   ["productos", "Productos"],
   ["pedidos", "Pedidos"],
+  ["opiniones", "Calificaciones"],
   ["cuenta", "Mi cuenta"],
 ];
 const LOW = 5;
@@ -212,6 +214,8 @@ export default function AdminPanel() {
             )}
           </>
         )}
+
+        {tab === "opiniones" && <ReviewsTab />}
 
         {tab === "cuenta" && <AccountTab />}
       </div>

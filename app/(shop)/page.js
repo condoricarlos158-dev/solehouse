@@ -5,6 +5,7 @@ import Reveal from "@/components/Reveal";
 import CountUp from "@/components/CountUp";
 import Countdown from "@/components/Countdown";
 import SafeImage from "@/components/SafeImage";
+import RatingSection from "@/components/RatingSection";
 
 const MARQUEE = ["ORIGINALES 100%", "ENVÍO A TODO EL PAÍS", "CAMBIOS EN 30 DÍAS", "JORDAN", "AIR FORCE ONE", "RUNNING", "NUEVOS INGRESOS CADA SEMANA"];
 
@@ -228,6 +229,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* CALIFICACIONES */}
+      <RatingSection />
+
       {/* FAQ */}
       <section className="section">
         <div className="container narrow">
@@ -254,7 +258,7 @@ export default function Home() {
           <Reveal className="newsletter">
             <div>
               <h2>Entra primero a los lanzamientos</h2>
-              <p>Suscríbete y recibe un 15% de descuento con el código <b>BIENVENIDO</b>.</p>
+              <p>Suscríbete y usa el código <b>SOLE10</b> para llevarte 10% de descuento.</p>
             </div>
             <form className="nl-form" action="/tienda">
               <input type="email" placeholder="tu@correo.com" aria-label="Correo" required />

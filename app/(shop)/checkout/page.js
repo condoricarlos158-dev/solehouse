@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useStore } from "@/components/StoreContext";
 import SafeImage from "@/components/SafeImage";
+import CouponBox from "@/components/CouponBox";
 import { money } from "@/lib/format";
 
 const CITIES = ["La Paz", "El Alto", "Santa Cruz", "Cochabamba", "Sucre", "Oruro", "Potosí", "Tarija", "Trinidad", "Cobija"];
@@ -103,6 +104,7 @@ export default function CheckoutPage() {
               <span>{money(l.product.price * l.qty)}</span>
             </div>
           ))}
+          <CouponBox />
           <div className="row-between"><span>Subtotal</span><span>{money(subtotal)}</span></div>
           {discount > 0 && <div className="row-between good"><span>Cupón {coupon}</span><span>−{money(discount)}</span></div>}
           <div className="row-between"><span>Envío</span><span>{shipping === 0 ? "Gratis" : money(shipping)}</span></div>

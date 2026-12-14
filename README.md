@@ -7,10 +7,11 @@ Tienda de zapatillas de demostración hecha con **Next.js 15 (App Router) + Reac
 - Inicio largo y animado: hero, colecciones, ofertas con cuenta regresiva, testimonios, galería, FAQ.
 - Tienda con filtros (categoría, marca, talla, precio, stock) y orden.
 - Ficha de producto: fotos, colores, tallas, cantidad, comprar ahora.
-- Carrito lateral + página de carrito con cupones (`SOLE10`, `BIENVENIDO`) y envío gratis desde Bs 1.500.
+- Carrito lateral + página de carrito con campo "Añadir cupón" (código `SOLE10` = 10% de descuento) y envío gratis desde Bs 1.500.
 - Checkout de demostración (no cobra nada, no pide datos de tarjeta).
 - Panel de administrador (`/admin`) con correo y contraseña: **dashboard con gráficos**, productos (precio, stock, agotados, visible/oculto, crear, editar, eliminar), pedidos con estados y **cuentas de administrador** (crear otros admins, cambiar contraseña).
 - **Base de datos en archivos JSON** (`data/products.json`, `data/orders.json`, `data/admins.json`) con API propia en `app/api`.
+- **Calificación de la página**: cualquier visitante escribe su nombre, elige de 1 a 5 estrellas y se guarda. El admin las ve y las modera en *Calificaciones*.
 - Diseño adaptable a celular, tablet, laptop y PC.
 - Más de 40 productos en 6 colecciones: Jordan, Air Force One, Running, Jóvenes 18+, Niños y Ofertas.
 
@@ -47,6 +48,7 @@ En producción (Vercel) **debes** definir `ADMIN_EMAIL`, `ADMIN_PASSWORD` y `AUT
 | `data/products.json` | Catálogo | Sí |
 | `data/orders.json` | Pedidos de clientes | No (`.gitignore`) |
 | `data/admins.json` | Admins extra (contraseñas con hash) | No (`.gitignore`) |
+| `data/reviews.json` | Calificaciones de la página | No (`.gitignore`) |
 
 Se crean solos al abrir la tienda. Si borras `products.json` se regenera con el catálogo original.
 
